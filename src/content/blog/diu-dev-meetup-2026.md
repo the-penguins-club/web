@@ -39,7 +39,7 @@ That is why we keep showing up on campuses. Students get to see what working eng
 
 **Rethinking Taste in Product Engineering** by Shahriar Ahmed Shovon. Shovon, a co-founder and product builder, talked about taste: the judgment that separates software that merely works from software people enjoy using, and why engineers should care about it as much as designers do.
 
-**No-Code and Low-Code for Developers**. This session looked at no-code and low-code tools from a developer's point of view: where they save real time, where they get in the way, and how to use them without giving up control.
+**No-Code and Low-Code for Developers** by Ishan Ahmed. Ishan's session looked at no-code and low-code tools from a developer's point of view: where they save real time, where they get in the way, and how to use them without giving up control.
 
 # A Special Guest
 
@@ -48,6 +48,14 @@ We were glad to welcome **Lucy Yang** from **Bangladesh China Club Ltd.** as a g
 # Devthon
 
 The meetup also closed out **Devthon**, a solo online hackathon on Devpost, sponsored by [puku.ai](https://puku.ai) and [poridhi.io](https://poridhi.io). Submissions ran from 22 November to 1 December, followed by public voting until 4 December. Participants picked one of seven playful themes, including *Grandma-Proof*, *Alien Onboarding*, *Ghost Town Rescue* and *Smallest Possible Product*. Projects were judged on creativity, technical execution, problem-solving and craftsmanship, and the three winners were announced on stage at the meetup.
+
+Congratulations to our winners:
+
+1. **Say It Slower** by Mahadi Rahman Jihad. Students often rush when presenting, and this app helps them slow down. It does real signal processing, works offline and fits on a single screen.
+2. **misery-engine** by Masud Ibn Musa. The cleverest take on the Reverse Hackathon theme: a learning model makes the UX worse, then shows what went wrong and how to fix it, so the bad UX actually teaches.
+3. **DIU Outline Mapper** by Tamjid Islam. The most useful entry for DIU students, showing which course topics get tested in exams, backed by 165 hand-checked real questions.
+
+All three stood out for solving a real problem and for commit histories that showed genuine work during the event.
 
 # What's Next
 
@@ -64,8 +72,6 @@ We are thrilled to have you on board. As you settle into the community, here is 
 * **Respect the Community**: Please take a moment to review and uphold the TPC community guidelines so we can keep this space welcoming and constructive for everyone.&#x20;
 * **Jump Into Discussions**: Don't hesitate to share what you're working on, join ongoing threads, and connect with peers.&#x20;
 * **Ask Questions**: Whether you are making your first Git commit or configuring a Linux environment, fellow open-source enthusiasts are here to help.
-
-![](/images/blog/diu-dev-meetup-2026/4.jpg)
 
 ![](/images/blog/diu-dev-meetup-2026/5.jpg)
 
