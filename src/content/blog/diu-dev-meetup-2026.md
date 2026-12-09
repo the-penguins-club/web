@@ -21,6 +21,28 @@ draft: false
 
 From The Penguins Club (TPC), our goal was to support this initiative to the best of our ability, but it was the energy, engagement, and enthusiasm from every attendee that truly brought the event to life. Thank you for showing up, supporting the vision, and staying engaged with us from start to finish.
 
+# The Morning at a Glance
+
+DIU Dev Meetup 2026 took place on **6 December** at Aminul Islam Hall, on the 6th floor of AB4 at the Daffodil International University permanent campus. Data Science Club DIU and The Penguins Club organized it together, with technical sponsorship from [Pipra Lab](https://pipralab.com) and support from AWS Student Builder Group DIU and Microsoft Student Ambassadors Club DIU.
+
+The idea was simple: get developers, designers and data folks into one room for a morning of talks, a quiz, a hackathon finale and plenty of conversation. Between 8:30 AM and 1:00 PM we had sessions, a tech quiz, the Devthon prize giving, and a long networking and photo session at the end.
+
+# The Sessions
+
+**Data Science in the Industry** by Mahbubur Rahman. Mahbubur talked about what data science work looks like outside the classroom, then walked through a hands-on prediction notebook on the classic Titanic dataset, going from raw data to a working model.
+
+**Rethinking Taste in Product Engineering** by Shahriar Ahmed Shovon. Shovon, a co-founder and product builder, talked about taste: the judgment that separates software that merely works from software people enjoy using, and why engineers should care about it as much as designers do.
+
+**No-Code and Low-Code for Developers**. This session looked at no-code and low-code tools from a developer's point of view: where they save real time, where they get in the way, and how to use them without giving up control.
+
+# Devthon
+
+The meetup also closed out **Devthon**, a solo online hackathon on Devpost, sponsored by [puku.ai](https://puku.ai) and [poridhi.io](https://poridhi.io). Submissions ran from 22 November to 1 December, followed by public voting until 4 December. Participants picked one of seven playful themes, including *Grandma-Proof*, *Alien Onboarding*, *Ghost Town Rescue* and *Smallest Possible Product*. Projects were judged on creativity, technical execution, problem-solving and craftsmanship, and the three winners were announced on stage at the meetup.
+
+# What's Next
+
+The learning doesn't stop here. Data Science Club DIU and AWS Student Builder Group DIU announced a **one-month bootcamp** at the meetup, so keep an eye on their pages for details.
+
 # A Warm Welcome to Newcomers from DIU
 
 ![](/images/blog/diu-dev-meetup-2026/2.jpg)![](/images/blog/diu-dev-meetup-2026/6.jpg)
