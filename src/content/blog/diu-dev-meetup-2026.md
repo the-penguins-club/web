@@ -27,6 +27,12 @@ DIU Dev Meetup 2026 took place on **6 December** at Aminul Islam Hall, on the 6t
 
 The idea was simple: get developers, designers and data folks into one room for a morning of talks, a quiz, a hackathon finale and plenty of conversation. Between 8:30 AM and 1:00 PM we had sessions, a tech quiz, the Devthon prize giving, and a long networking and photo session at the end.
 
+# Why a Dev Meetup?
+
+Online communities are great for quick answers, but a lot of things only happen in person. A student who would never post a "beginner" question in a group chat will happily ask it over tea after a talk. Someone stuck on what to learn next can hear directly from people who have been through it. And a hallway conversation can turn into a first open source contribution, a project partner or a job lead.
+
+That is why we keep showing up on campuses. Students get to see what working engineers actually do day to day, and the gap between coursework and industry feels a lot smaller. The wider FOSS community in Bangladesh gets new contributors, mentors and organizers. For TPC, every meetup like this brings in people who will one day run the next workshop, review someone's first pull request or start a community of their own.
+
 # The Sessions
 
 **Data Science in the Industry** by Mahbubur Rahman. Mahbubur talked about what data science work looks like outside the classroom, then walked through a hands-on prediction notebook on the classic Titanic dataset, going from raw data to a working model.
@@ -34,6 +40,10 @@ The idea was simple: get developers, designers and data folks into one room for 
 **Rethinking Taste in Product Engineering** by Shahriar Ahmed Shovon. Shovon, a co-founder and product builder, talked about taste: the judgment that separates software that merely works from software people enjoy using, and why engineers should care about it as much as designers do.
 
 **No-Code and Low-Code for Developers**. This session looked at no-code and low-code tools from a developer's point of view: where they save real time, where they get in the way, and how to use them without giving up control.
+
+# A Special Guest
+
+We were glad to welcome **Lucy Yang** from **Bangladesh China Club Ltd.** as a guest at the meetup. Lucy offered her support for any hardware needs the community has, and said she can help supply hardware for our projects. For a community that loves tinkering with Linux on everything from old laptops to single-board computers, that is a big help, and we look forward to working with her.
 
 # Devthon
 
