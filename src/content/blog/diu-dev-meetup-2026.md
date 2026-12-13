@@ -37,9 +37,11 @@ That is why we keep showing up on campuses. Students get to see what working eng
 
 **Data Science in the Industry** by Mahbubur Rahman. Mahbubur talked about what data science work looks like outside the classroom, then walked through a hands-on prediction notebook on the classic Titanic dataset, going from raw data to a working model.
 
-**Rethinking Taste in Product Engineering** by Shahriar Ahmed Shovon. Shovon, a co-founder and product builder, talked about taste: the judgment that separates software that merely works from software people enjoy using, and why engineers should care about it as much as designers do.
+**Rethinking Taste in Product Engineering** by Shahriar Ahmed Shovon. Shovon, a co-founder and product builder, used a live A/B experiment to show that taste is judgment, not personal opinion: the thing that separates software that merely works from software people enjoy using.
 
-**No-Code and Low-Code for Developers** by Ishan Ahmed. Ishan's session looked at no-code and low-code tools from a developer's point of view: where they save real time, where they get in the way, and how to use them without giving up control.
+**No-Code and Low-Code for Developers, with Salesforce** by Ishan Ahmed. Ishan's session looked at no-code and low-code tools from a developer's point of view: where they save real time, where they get in the way, and how to use them without giving up control.
+
+**AI & Microsoft Certification Study Group** by Nafiun Al Amin (Power Platform Developer, DataCrafters; 5x Microsoft Certified). Nafiun shared insights into preparing for Microsoft certifications, navigating Microsoft's certification ecosystem, and building a structured approach to continuous learning and professional development.
 
 # A Special Guest
 
@@ -80,6 +82,7 @@ We are thrilled to have you on board. As you settle into the community, here is 
 Events like these are only possible through the collective effort and mentorship of dedicated community members. We extend our heartfelt gratitude to:
 
 * **@labnann** sir and **Tahnik** bhai for their invaluable support with Devthon.
-* **@shahriar_shovon**, **@r00t3d0**, **@fazlerabbi37**, and **@bdeshi** for their presence, guidance, and continued encouragement throughout the meetup.
+* **@uthsobcb** who led the entire event and pulled it off successfully, while delegating the right tasks to the right people.
+* **@shahriarAS**, **@r00t3d0**, **@fazlerabbi37**, and **@bdeshi** for their presence, guidance, and continued encouragement throughout the meetup.
 
 Thank you once again to everyone who made DIU Dev Meetup 2026 a memorable milestone. Let’s keep learning, building, and contributing together! ✨&#xA;
