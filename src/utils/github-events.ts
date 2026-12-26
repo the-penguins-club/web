@@ -23,7 +23,9 @@ export interface GitHubIssue {
 }
 
 const GITHUB_REPO = 'the-penguins-club/events';
-const GITHUB_API_URL = `https://api.github.com/repos/${GITHUB_REPO}/issues?state=all&per_page=100`;
+// Only maintainers can add labels, so this is the approval step. Keep it out of the issue templates.
+const APPROVED_LABEL = 'approved';
+const GITHUB_API_URL = `https://api.github.com/repos/${GITHUB_REPO}/issues?state=all&labels=${APPROVED_LABEL}&per_page=100`;
 
 /**
  * Normalizes title string into a clean URL-friendly slug
@@ -36,6 +38,13 @@ function slugify(text: string): string {
     .replace(/[^\w\s-]/g, '')
     .replace(/[\s_-]+/g, '-')
     .replace(/^-+|-+$/g, '');
+}
+
+/**
+ * Checks if an issue carries a label (case-insensitive)
+ */
+function hasLabel(issue: GitHubIssue, name: string): boolean {
+  return Array.isArray(issue.labels) && issue.labels.some((l) => (typeof l === 'string' ? l : l.name).toLowerCase() === name);
 }
 
 /**
@@ -406,10 +415,11 @@ export async function fetchEventsFromGitHub(): Promise<CommunityEvent[]> {
       return seedEvents;
     }
 
-    // Filter only event issues (exclude PRs and closed issues if desired)
+    // Publish only event issues a maintainer has approved (exclude PRs and closed issues if desired)
     const eventIssues = issues.filter((issue) => {
       if (issue.pull_request) return false;
-      const hasEventLabel = Array.isArray(issue.labels) && issue.labels.some((l) => (typeof l === 'string' ? l : l.name).toLowerCase() === 'event');
+      if (!hasLabel(issue, APPROVED_LABEL)) return false;
+      const hasEventLabel = hasLabel(issue, 'event');
       const hasEventTitle = issue.title.toLowerCase().startsWith('[event]');
       return hasEventLabel || hasEventTitle;
     });
